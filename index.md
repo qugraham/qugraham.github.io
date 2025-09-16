@@ -23,9 +23,9 @@ Welcome! I’m an experienced leader at the intersection of data science and pro
 ## 🔹 Featured Projects
 
 ### 📊 Customer Experience Score Modeling  
-**Role:** Product Owner and DS
-**Summary:** Supported the development of and currently own a proprietary CX score modeled on credit scoring to track customer experience health across journeys and channels, integrating 90+ behavioral and survey factors, used binning + WOE to stabilize effects, and produced deciles for monitoring and action.
-**Techniques:** Python (pandas, numpy, scikit-learn, matplotlib), SQL, binning/WOE, decile analysis
+**Role:** Product Owner and DS  
+**Summary:** Supported the development of and currently own a proprietary CX score modeled on credit scoring to track customer experience health across journeys and channels, integrating 90+ behavioral and survey factors, used binning + WOE to stabilize effects, and produced deciles for monitoring and action.  
+**Techniques:** Python (pandas, numpy, scikit-learn, matplotlib), SQL, binning/WOE, decile analysis  
 [🔗 View Repo](https://github.com/qugraham/project-cx-score-modeling)
 
 ---
