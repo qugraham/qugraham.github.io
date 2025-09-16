@@ -1,4 +1,4 @@
-# Quentin R. Graham  
+# Quentin Graham  
 Executive Director, CX Insights and Enablement  
 
 Welcome! I’m an experienced leader at the intersection of data science and product strategy. I build analytics frameworks, predictive models, and research tools that help organizations understand customers, improve experiences, and drive growth.  
@@ -23,9 +23,9 @@ Welcome! I’m an experienced leader at the intersection of data science and pro
 ## 🔹 Featured Projects
 
 ### 📊 Customer Experience Index Modeling  
-**Role:** Lead Data Scientist  
-**Summary:** Built a proprietary index modeled on credit scoring to track customer experience health across journeys and channels, integrating 90+ behavioral and survey factors.  
-**Techniques:** Python, Weight of Evidence, Feature Binning  
+**Role:** Product Owner and DS
+**Summary:** Supported the development of and currently own a proprietary CX score modeled on credit scoring to track customer experience health across journeys and channels, integrating 90+ behavioral and survey factors, used binning + WOE to stabilize effects, and produced deciles for monitoring and action.
+**Techniques** Python (pandas, numpy, scikit-learn, matplotlib), SQL, binning/WOE, decile analysis
 [🔗 View Repo](https://github.com/qugraham/project-cx-index-modeling)
 
 ---
